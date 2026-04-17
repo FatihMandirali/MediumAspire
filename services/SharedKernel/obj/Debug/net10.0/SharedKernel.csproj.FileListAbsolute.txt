@@ -1,0 +1,11 @@
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/SharedKernel/bin/Debug/net10.0/SharedKernel.deps.json
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/SharedKernel/bin/Debug/net10.0/SharedKernel.dll
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/SharedKernel/bin/Debug/net10.0/SharedKernel.pdb
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/SharedKernel/obj/Debug/net10.0/SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/SharedKernel/obj/Debug/net10.0/SharedKernel.AssemblyInfoInputs.cache
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/SharedKernel/obj/Debug/net10.0/SharedKernel.AssemblyInfo.cs
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/SharedKernel/obj/Debug/net10.0/SharedKernel.csproj.CoreCompileInputs.cache
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/SharedKernel/obj/Debug/net10.0/SharedKernel.dll
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/SharedKernel/obj/Debug/net10.0/refint/SharedKernel.dll
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/SharedKernel/obj/Debug/net10.0/SharedKernel.pdb
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/SharedKernel/obj/Debug/net10.0/ref/SharedKernel.dll

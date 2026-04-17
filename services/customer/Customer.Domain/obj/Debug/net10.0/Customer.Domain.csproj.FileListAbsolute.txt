@@ -1,0 +1,11 @@
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/customer/Customer.Domain/bin/Debug/net10.0/Customer.Domain.deps.json
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/customer/Customer.Domain/bin/Debug/net10.0/Customer.Domain.dll
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/customer/Customer.Domain/bin/Debug/net10.0/Customer.Domain.pdb
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/customer/Customer.Domain/obj/Debug/net10.0/Customer.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/customer/Customer.Domain/obj/Debug/net10.0/Customer.Domain.AssemblyInfoInputs.cache
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/customer/Customer.Domain/obj/Debug/net10.0/Customer.Domain.AssemblyInfo.cs
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/customer/Customer.Domain/obj/Debug/net10.0/Customer.Domain.csproj.CoreCompileInputs.cache
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/customer/Customer.Domain/obj/Debug/net10.0/Customer.Domain.dll
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/customer/Customer.Domain/obj/Debug/net10.0/refint/Customer.Domain.dll
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/customer/Customer.Domain/obj/Debug/net10.0/Customer.Domain.pdb
+/Users/fatihmandirali/Documents/ws/lessons/aspire/Aspire/Aspire/services/customer/Customer.Domain/obj/Debug/net10.0/ref/Customer.Domain.dll
